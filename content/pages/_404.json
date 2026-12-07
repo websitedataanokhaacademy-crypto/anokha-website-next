@@ -1,0 +1,12 @@
+{
+ "path": "/404",
+ "title": "Page not found | Anokha Academy",
+ "description": "This page doesn't exist.",
+ "ogImage": "/assets/logo-horizontal.png",
+ "nav": "",
+ "type": "system",
+ "published": true,
+ "jsonLd": "",
+ "html": "<section class=\"page-hero nf\"><div class=\"hero-bg\" aria-hidden=\"true\"><div class=\"grid-lines\"></div><div class=\"blob b1\"></div></div><div class=\"container\"><b class=\"nf-code grad load-in\">404</b><h1 class=\"page-title load-in\" style=\"--d:.1s\">This page took a <em>wrong turn.</em></h1><p class=\"page-lead load-in\" style=\"--d:.18s\">The page you&#x27;re looking for doesn&#x27;t exist or has moved.</p><div class=\"hero-ctas load-in\" style=\"--d:.26s\"><a href=\"/\" class=\"btn btn-primary magnetic\">Back to home <i class=\"arr\">→</i></a><a href=\"/services\" class=\"btn btn-ghost magnetic\">Browse services</a></div></div></section>",
+ "updatedAt": "2026-12-01T10:35:33.127Z"
+}

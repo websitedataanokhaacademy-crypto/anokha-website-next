@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.env*.local
+
+# CMS private data (leads, password hash, version history)
+content/_private/
+
+# upload ZIPs for hosting
+deploy/
